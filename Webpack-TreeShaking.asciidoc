@@ -9,4 +9,4 @@
 大致实现：webpack打包时若开启optimization.sideEffects,则webpack会检测项目中引入的npm包的package.json中的sideEffects属性值来进行shaking。若开启了optimization.usedExports，则webpack会在打包时为未使用的模块打上unused备注来标记当前模块没有被使用。开启optimization.minimize在压缩的时候会对代码进行精简，移除一些无用代码和未使用的模块。
 
 相关链接：
-1、https://segmentfault.com/q/1010000018871965
+1、https://segmentfault.com/q/1010000018871965[https://segmentfault.com/q/1010000018871965]
