@@ -46,19 +46,18 @@ indent_style = tab
 
 ``` javascript
 {
+  "sync.forceUpload": false,
+  "sync.autoDownload": true,
+  "sync.autoUpload": true,
+  "files.autoSave": "onFocusChange",
   "editor.tabSize": 2,
   // 保存时自动格式化
   "editor.formatOnSave": true,
-  // 保存时按eslint规则格式化
-  "eslint.autoFixOnSave": true,
+  "workbench.iconTheme": "vscode-icons",
   "eslint.validate": [
     "javascript",
     "javascriptreact",
-    "vue-html",
-    {
-      "language": "vue",
-      "autoFix": true
-    }
+    "vue-html"
   ],
   "eslint.options": {
     "extensions": [
@@ -67,14 +66,16 @@ indent_style = tab
     ]
   },
   "eslint.alwaysShowStatus": true,
-  // .vue文件 html代码块使用js-beautify-html来格式化
-  "vetur.format.defaultFormatter.html": "js-beautify-html",
+  "vetur.format.defaultFormatter.html": "prettyhtml",
   "vetur.format.defaultFormatterOptions": {
-    "js-beautify-html": {
-      // 强制属性换行
-      "wrap_attributes": "force-expand-multiline"
+    "prettyhtml": {
+      "wrapAttributes": true
     }
-  }
+  },
+ "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+  "todo-tree.tree.showScanModeButton": false
 }
 ```
 
